@@ -86,19 +86,6 @@
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | What it does | Stack |
-|---|---|---|
-|  [**Zerox**](https://github.com/LevelVoid/zerox) | Replaces a manual WhatsApp-based xerox shop workflow with a QR-scan-to-print system, real-time delivery via WebSockets | Next.js, TypeScript, Supabase |
-|  [**Collab-Code**](https://github.com/LevelVoid/Collab-code) | Real-time collaborative IDE for dev teams and mentor-mentee debugging, with in-browser code execution | Node.js, Express.js, MongoDB, WebSockets |
-|  [**EcoOps**](https://github.com/LevelVoid/EcoOps) | Agentic AI supervisor that monitors a coding agent for hallucinations/loops to reduce wasted compute | Python, Gemini, Vertex AI, Arize MCP, OpenTelemetry |
-|  [**eCommerce iOS App**](https://github.com/LevelVoid/WSiOS_Ecommerce) | AI-powered room-based product recommendations using vector embeddings, AR try-on | SwiftUI, Supabase, pgvector, ARKit |
-|  [**Cyster**](https://github.com/LevelVoid/MITWPU_Group2_PCOS_App) | iOS health app for PCOS management with on-device AI food scanning and grounded health insights — team project | Swift, CoreML, Vision Framework |
-|  [**FleetSync**](https://github.com/LevelVoid/FleetSync) | Multi-persona Fleet Management iOS app, built during my Infosys internship | Swift, SwiftUI, Supabase, WebSockets |
-
----
-
 ### 📊 GitHub Stats
 
 <p align="center">
