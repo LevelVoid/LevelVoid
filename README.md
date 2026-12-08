@@ -1,71 +1,17 @@
-<h1 align="center">Hi 👋, I'm Pradeep Biswas</h1>
-<h3 align="center">Software Engineer building across iOS, full-stack web, and AI/agentic systems</h3>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/trace-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/trace-light.svg" />
+    <img alt="Pradeep Biswas live OpenTelemetry trace profile" src="./assets/trace-dark.svg" width="860" />
+  </picture>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=LevelVoid&style=flat&color=blue" alt="profile views" />
-</p>
+  <br /><br />
 
----
-
-### 🔭 What I'm up to
-- 🔭 Building impactful apps and experimenting with agentic AI systems
-- 🌱 Currently going deeper into LLM observability, evaluation and AI research
-- 💬 Ask me about iOS development, engineering behind systems, or applied ML
-- 🤝 Open to collaborating on AI-powered or real-time products
-- 📫 Reach me at **pradeep211005@gmail.com**
-- ⚡ Fun fact: I wanted to be a Pokémon trainer (still do)
-
----
-
-### 🧰 Tech Arsenal
-
-#### ⌨️ Languages
-- **Production & Daily:** ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![Swift](https://img.shields.io/badge/swift-F54A2A?style=flat&logo=swift&logoColor=white)
-- **Algorithmic & CP:** ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white)
-
-<br>
-
-#### 🧠 AI, Agents & Applied ML
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/🤗%20HuggingFace-FFD21E?style=flat)
-![GoogleCloud](https://img.shields.io/badge/Vertex%20AI-4285F4?style=flat&logo=googlecloud&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white)
-- **Currently Learning:** [![JAX](https://custom-icon-badges.demolab.com/badge/JAX-222827?logo=jax&logoColor=ffffff)](#)
-
-<br>
-
-#### 📱 Native iOS & Edge AI
-![SwiftUI](https://img.shields.io/badge/SwiftUI-FA7343?style=flat&logo=swift&logoColor=white)
-![ARKit](https://img.shields.io/badge/ARKit-000000?style=flat&logo=apple&logoColor=white)
-![CoreML](https://img.shields.io/badge/CoreML-000000?style=flat&logo=apple&logoColor=white)
-![RealityKit](https://img.shields.io/badge/RealityKit-000000?style=flat&logo=apple&logoColor=white)
-
-<br>
-
-#### 🌐 Full-Stack & Real-Time Systems
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat&logo=express&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
-![Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=flat&logo=apachekafka)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=flat&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat&logo=mongodb&logoColor=white)
-
-<br>
-
-#### 🛠️ Infrastructure & Tools
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
-![JIRA](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white)
-
----
-
-### 🌐 Connect with me
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:pradeep211005@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/pradeep-biswas-764511287/)
-
-
-⚡ Open to internship and full time opportunities
+  <a href="https://www.linkedin.com/in/pradeep-biswas-developer/">LinkedIn</a> ·
+  <a href="mailto:pradeep211005@gmail.com">Email</a> ·
+  <a href="https://github.com/open-telemetry/opentelemetry-cpp/pull/4437">OTel #4437</a> ·
+  <a href="https://github.com/apple/container/pull/2103">Apple Container #2103</a> ·
+  <a href="https://github.com/huggingface/transformers/pull/47218">HF Transformers #47218</a> ·
+  <a href="https://github.com/libp2p/py-libp2p/pull/1594">py-libp2p #1594</a> ·
+  <a href="https://github.com/mozilla-mobile/firefox-ios/pull/34874">Firefox iOS #34874</a>
+</div>
