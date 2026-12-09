@@ -107,10 +107,10 @@
 
   <!-- Live Telemetry Strip -->
   <rect x="36" y="580" width="748" height="30" rx="6" fill="#f6f8fa" stroke="#eaeef2" />
-  <text x="50" y="599" class="mono"><tspan class="stat-k">Repos </tspan><tspan class="stat-v">53</tspan><tspan class="stat-k">   ·   Merged PRs </tspan><tspan class="stat-v">25</tspan><tspan class="stat-k">   ·   Stars </tspan><tspan class="stat-v">17</tspan><tspan class="stat-k">   ·   Latest </tspan><tspan class="stat-v">Sahayak (20h ago)</tspan></text>
+  <text x="50" y="599" class="mono"><tspan class="stat-k">Repos </tspan><tspan class="stat-v">53</tspan><tspan class="stat-k">   ·   Merged PRs </tspan><tspan class="stat-v">25</tspan><tspan class="stat-k">   ·   Stars </tspan><tspan class="stat-v">17</tspan><tspan class="stat-k">   ·   Latest </tspan><tspan class="stat-v">Sahayak (1d ago)</tspan></text>
 
   <!-- Bottom Interactive Prompt -->
   <text x="36" y="631" class="mono live">$</text>
   <rect x="50" y="620" width="7.5" height="13" rx="1" fill="#1a7f37" class="cursor" />
-  <text x="784" y="631" text-anchor="end" class="mono tag">Auto-synced 08 Dec, 19:04 IST</text>
+  <text x="784" y="631" text-anchor="end" class="mono tag">Auto-synced 09 Dec, 09:04 IST</text>
 </svg>
